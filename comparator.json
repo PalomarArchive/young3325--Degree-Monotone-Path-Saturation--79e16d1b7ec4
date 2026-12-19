@@ -1,0 +1,8 @@
+{
+  "challenge_module": "MathResearch.Projects.Research001.Challenge",
+  "solution_module": "MathResearch.Projects.Research001.Solution",
+  "theorem_names": [
+    "MathResearch.Research001.Verification.degree_monotone_path_saturation_residue_two"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

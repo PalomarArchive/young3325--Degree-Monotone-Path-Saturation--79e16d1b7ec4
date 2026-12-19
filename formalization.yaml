@@ -1,0 +1,112 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Degree-monotone path saturation at order 6m+2",
+    "description": "For each integer m at least one, the minimum number of edges in a finite simple graph on 6m+2 vertices that is saturated with respect to a degree-monotone path on five vertices equals 7m+4.",
+    "authors": [
+      "Shin Young Jae"
+    ],
+    "responsible_maintainers": [
+      "Shin Young Jae"
+    ],
+    "license": "MIT"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C35",
+      "05C38"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Exact degree-monotone path saturation for order 6m+2",
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "This formalization presents the exact residue-two result. The documented search did not identify an earlier proof of the same formula in the sources examined. Novelty and priority remain unverified."
+    },
+    {
+      "title": "The Saturation Number for the Length of Degree Monotone Paths",
+      "authors": [
+        "Yair Caro",
+        "Josef Lauri",
+        "Christina Zarb"
+      ],
+      "type": "paper",
+      "id": "https://arxiv.org/abs/1409.5213",
+      "relationship": "background",
+      "note": "Source of the problem and prior constructions."
+    },
+    {
+      "title": "Degree-monotone path saturation with bounded average degree",
+      "authors": [
+        "Akbar Davoodi"
+      ],
+      "type": "paper",
+      "id": "https://arxiv.org/abs/2612.23384",
+      "relationship": "other",
+      "note": "Provides structural and counting results used in the present argument; the exact residue-two result and priority remain subject to further source review."
+    },
+    {
+      "title": "On the saturation number for degree-monotone paths",
+      "authors": [
+        "Žarko Ranđelović"
+      ],
+      "type": "paper",
+      "id": "https://arxiv.org/abs/2612.26514",
+      "relationship": "other",
+      "note": "Provides structural and counting results used in the present argument; the exact residue-two result and priority remain subject to further source review."
+    },
+    {
+      "title": "Degree-monotone path saturation: linear edge bounds and explicit insertion obstructions",
+      "authors": ["Z. He"],
+      "id": "https://doi.org/10.5281/zenodo.25122257",
+      "relationship": "other",
+      "note": "Bibliographic details are reported in Davoodi's reference 7. The preprint itself was inaccessible to this project. No theorem or priority claim here relies on its contents."
+    }
+  ],
+  "status": {
+    "scope": "The target quantifies over every natural number m at least one and all finite simple graphs of order 6m+2, including disconnected graphs. The complete mathematical result and its Lean proof use path order five.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "framework": "Codex",
+        "tool_setup": "AI-assisted mathematical investigation, proof development, Lean formalization, and AI review. Effective model and effort are not always observable."
+      }
+    ],
+    "notes": "A human researcher selected and directed the project. Agents developed mathematical arguments and Lean code. A human expert has not yet independently reviewed the complete proof. Model-specific usage, time, and costs were not consistently recorded."
+  },
+  "fidelity": {
+    "divergences": "The candidate embeds definitions from the approved Foundations module. A Lean definitional-equality bridge and separate non-blind AI source review passed for the protected candidate hash. External human statement review remains outstanding."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "A separate AI Referee source-first statement review passed for the candidate hash; inherited context made it non-blind. Independent human mathematical review remains outstanding."
+  },
+  "alignment": {
+    "namespace": "MathResearch.Research001",
+    "statements": [
+      {
+        "source": "Caro, Lauri, and Zarb, Problem 7, restricted to order 6m+2 and path order five",
+        "lean": "MathResearch.Research001.Verification.degree_monotone_path_saturation_residue_two",
+        "module": "MathResearch.Projects.Research001.Challenge",
+        "status": "proved",
+        "note": "Candidate source-built exports passed an unsandboxed Comparator run with Lean default; independent-kernel prior Solution export has identical SHA-256. Sandboxed certification and external review remain outstanding."
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{"version": "0.1.0",
+ "sandboxed": false,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl MathResearch.Research001.eight_block_free: lean4lean took 21223\n[anonymous]:thmDecl MathResearch.Research001.eight_insertion_paths: lean4lean took 1339\n[anonymous]:thmDecl MathResearch.Research001.six_block_free: lean4lean took 4886\n[anonymous]:thmDecl _private.MathResearch.Projects.Research001.LeafEight.0.MathResearch.Research001.certifyLeafCandidates._proof_1_1: lean4lean took 9015\nchecked 10006 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 10009 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 10009 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.1s (index 0.0s), check 17.5s\ncon-leche: stats: check pool: 17.592s wall, 16 workers, 10009 records, busy 45.684s (16.2%); tail 16.398s after the last start, 16 busy then, 26.633s worker-time in it (10.1%)\ncon-leche: stats: slowest checks: 17.415s theorem MathResearch.Research001.eight_block_free (#5760)\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "export_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "config":
+  {"theorem_names":
+   ["MathResearch.Research001.Verification.degree_monotone_path_saturation_residue_two"],
+   "solution_module": "MathResearch.Projects.Research001.Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": null,
+   "challenge_module": "MathResearch.Projects.Research001.Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}

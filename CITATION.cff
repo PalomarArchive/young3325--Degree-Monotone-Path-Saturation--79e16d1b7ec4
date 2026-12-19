@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it using the following metadata."
+type: software
+title: "Degree-monotone path saturation at order 6m+2: Lean formalization"
+authors:
+  - family-names: Shin
+    given-names: Young Jae

@@ -1,0 +1,7 @@
+# Verification summary
+
+The selected theorem states the exact saturation number for every positive natural number m. The approved candidate Challenge contains the definitions and statement; the Solution provides a proof. The Challenge deliberately uses a `sorry` as a statement placeholder; the audited Solution does not depend on `sorryAx` and the reported transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`.
+
+The local Windows candidate build compiled 18 project modules from candidate source into a fresh output directory, using cached pinned Mathlib and other dependency artifacts. The Candidate Challenge and Solution were exported and an unsandboxed Comparator run accepted the statement match, permitted axioms, and Lean default kernel. Comparator's own source build/export steps were skipped in that run. The Solution export SHA-256 is `bb3091669efd8592f5a274a00235d3f306b4040b4b8469ed9a0170dad3de664a`, the same bytes previously accepted in an unsandboxed run by Lean default, Lean paranoid, NanoDa, lean4lean, con-ron and con-leche. The other kernels were not rerun during the candidate comparison.
+
+The candidate statement has a separately reviewed baseline, a Lean definitional equality check against the original, and a non-blind separate AI statement review. It has not had independent human mathematical review or authoritative sandboxed certification. The result's novelty and priority remain unverified. Palomar has not evaluated or accepted the package.
