@@ -23,9 +23,9 @@
   "sources": [
     {
       "title": "Exact degree-monotone path saturation for order 6m+2",
-      "type": "original-proof",
+      "type": "other",
       "relationship": "other",
-      "note": "This formalization presents the exact residue-two result. The documented search did not identify an earlier proof of the same formula in the sources examined. Novelty and priority remain unverified."
+      "note": "This entry describes the exact residue-two result in this formalization. The source relationships below identify adapted prior results; whether this exact formula has appeared earlier remains unverified."
     },
     {
       "title": "The Saturation Number for the Length of Degree Monotone Paths",
@@ -46,8 +46,8 @@
       ],
       "type": "paper",
       "id": "https://arxiv.org/abs/2612.23384",
-      "relationship": "other",
-      "note": "Provides structural and counting results used in the present argument; the exact residue-two result and priority remain subject to further source review."
+      "relationship": "adapts",
+      "note": "Theorem 1.1 gives σ_4(n) ≥ ⌈7n/6⌉, hence the 7m+3 lower bound at n=6m+2. The declaration residue_two_base_lower in LowerCounting.lean proves that specialization from Lean graph-counting lemmas. Lemmas 2.1–2.2 and Sections 2–3 supply local-maximum, low-degree and incidence-counting arguments adapted to the target."
     },
     {
       "title": "On the saturation number for degree-monotone paths",
@@ -56,12 +56,14 @@
       ],
       "type": "paper",
       "id": "https://arxiv.org/abs/2612.26514",
-      "relationship": "other",
-      "note": "Provides structural and counting results used in the present argument; the exact residue-two result and priority remain subject to further source review."
+      "relationship": "adapts",
+      "note": "Observation 5 and Lemmas 6–8 analyze insertions, leaves, degree-two components and high-core isolates. Corresponding restricted Lean results occur in InsertionObstructions and LowDegreePaths; LowerCounting formalizes relevant degree and edge identities. The paper does not thereby claim the exact 6m+2 formula."
     },
     {
       "title": "Degree-monotone path saturation: linear edge bounds and explicit insertion obstructions",
-      "authors": ["Z. He"],
+      "authors": [
+        "Z. He"
+      ],
       "id": "https://doi.org/10.5281/zenodo.25122257",
       "relationship": "other",
       "note": "Bibliographic details are reported in Davoodi's reference 7. The preprint itself was inaccessible to this project. No theorem or priority claim here relies on its contents."
